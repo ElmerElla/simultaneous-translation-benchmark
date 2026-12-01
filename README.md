@@ -4,6 +4,20 @@ An offline review of Windows test recordings for **Transync AI, Parley Voice, Pa
 
 **[Full report](docs/report.md)** · **[Current comparison data](data/comparison.csv)** · **[Historical workbook](benchmark-results.xlsx)** · **[Doubao Mac examples](docs/parley-normal-20261116.md)**
 
+## November 2026 results at a glance
+
+| Product | First caption / first audible translation (s) | Fixed passage fact check |
+| --- | ---: | --- |
+| [Transync AI](https://www.parleyvoice.com/compare/transync-ai) | 4.8 / 18.3 | Final captions and translated speech 5/5 |
+| [Parley Voice (Qwen Live)](https://www.parleyvoice.com/meeting-translation) | 3.4 / 3.8 | Final captions and speech 5/5 in both normal runs |
+| [Palabra](https://www.parleyvoice.com/compare/palabra) | 14.3 / 14.8 | Final captions 5/5; some spoken currency details unconfirmed |
+| [Maestra Live](https://www.parleyvoice.com/compare/maestra-live) | 3.7 / 16.0 | Final captions and translated speech 5/5 |
+| [JotMe](https://www.parleyvoice.com/compare/jotme) | 3.9 / 5.1 | 3/5 in the normal run; amount mistranslated |
+| [Wordly](https://www.parleyvoice.com/compare/wordly) | 2.3 / unconfirmed | Final captions 5/5; release wording ambiguous. With broadcast enabled in a later recording, first audio arrived at 15.1 s |
+| iFLYTEK Simultaneous Interpretation | 3.0 / 9.6 | Captions and speech 5/5 in the normal and sender-side configuration recordings |
+
+These timings are observations in the test recordings, with differing recording paths and audio tracks. They do not establish what remote participants hear, overall accuracy, or stable average or P95 latency. See the [Parley Voice benchmark page and downloadable timing CSV](https://www.parleyvoice.com/benchmarks/meeting-voice-translation-latency-2026) and the [full methodology and source clips](docs/report.md). For purchasing context, see the [English buying guide](https://www.parleyvoice.com/blog/simultaneous-translation-buying-guide-2026) or [中文选购指南](https://www.parleyvoice.cn/zh/blog/simultaneous-translation-buying-guide-2026).
+
 The adopted comparison covers **47 scenarios and 19 videos**. Parley Voice uses the latest adopted Qwen Live test, recorded on **November 12, 2026**: first subtitle / first audible translated speech **3.4 / 3.8 seconds** on the first input and **4.5 / 5.0 seconds** on the repeated input. The impaired-network test was recorded on November 11. Exact application build numbers were not fully archived.
 
 The two Doubao Mac examples use different audio from the standard S01 comparison script. They provide supplementary evidence of low latency, reaching approximately **1.7 seconds** for a short greeting. They are **excluded from cross-product comparisons**. Pauses may help earlier segmentation, but these samples cannot quantify the reduction caused by a pause. Earlier recordings remain historical evidence.
