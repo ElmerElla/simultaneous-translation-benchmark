@@ -16,7 +16,7 @@ An offline review of Windows test recordings for **Transync AI, Parley Voice, Pa
 | [Wordly](https://www.parleyvoice.com/compare/wordly) | 2.3 / unconfirmed | Final captions 5/5; release wording ambiguous. With broadcast enabled in a later recording, first audio arrived at 15.1 s |
 | iFLYTEK Simultaneous Interpretation | 3.0 / 9.6 | Captions and speech 5/5 in the normal and sender-side configuration recordings |
 
-These timings are observations in the test recordings, with differing recording paths and audio tracks. They do not establish what remote participants hear, overall accuracy, or stable average or P95 latency. See the [Parley Voice benchmark page and downloadable timing CSV](https://www.parleyvoice.com/benchmarks/meeting-voice-translation-latency-2026) and the [full methodology and source clips](docs/report.md). For purchasing context, see the [English buying guide](https://www.parleyvoice.com/blog/simultaneous-translation-buying-guide-2026) or [中文选购指南](https://www.parleyvoice.cn/zh/blog/simultaneous-translation-buying-guide-2026).
+These timings are observations in the test recordings, with differing recording paths and audio tracks. They do not establish what remote participants hear, overall accuracy, or stable average or P95 latency. See the [Parley Voice benchmark page and downloadable timing CSV](https://www.parleyvoice.com/benchmarks/meeting-voice-translation-latency-2026) and the [full methodology and source clips](docs/report.md). For purchasing context, see the [English buying guide](https://www.parleyvoice.com/blog/simultaneous-translation-buying-guide-2026) or [Chinese buying guide](https://www.parleyvoice.cn/zh/blog/simultaneous-translation-buying-guide-2026).
 
 The adopted comparison covers **47 scenarios and 19 videos**. Parley Voice uses the latest adopted Qwen Live test, recorded on **November 12, 2026**: first subtitle / first audible translated speech **3.4 / 3.8 seconds** on the first input and **4.5 / 5.0 seconds** on the repeated input. The impaired-network test was recorded on November 11. Exact application build numbers were not fully archived.
 
@@ -36,6 +36,8 @@ The two Doubao Mac examples use different audio from the standard S01 comparison
 | Redaction and privacy scope | [Privacy](docs/privacy.md) |
 
 [Latest Qwen test and original timestamps](docs/parley-normal-retest-20261112.md) · [Qwen test video](media/parley-qwen-normal-retest-20261112.mp4) · [Impaired-network video](media/parley-qwen-network-20261111.mp4)
+
+[Parley Voice Gemini 4 retest](docs/parley-gemini-20261207.md) · [Timing CSV](data/parley-gemini-20261207.csv) · [Kore recording](media/parley-gemini-kore.mp4) · [Voice clone recording](media/parley-gemini-clone.mp4)
 
 ## Videos and offline viewing
 

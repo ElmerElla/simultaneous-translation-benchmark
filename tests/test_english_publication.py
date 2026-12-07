@@ -1,3 +1,4 @@
+import hashlib
 import json
 import re
 import unittest
@@ -19,6 +20,8 @@ class Assets(HTMLParser):
             self.links.append(attrs['src'])
         if tag == 'video':
             self.videos.append(attrs['src'])
+            if 'poster' in attrs:
+                self.links.append(attrs['poster'])
         if tag == 'a':
             self.links.append(attrs['href'])
 
@@ -41,7 +44,7 @@ class EnglishPublicationTests(unittest.TestCase):
         self.assertIn('lang="en"', html)
         for product in json.loads((ROOT / 'data/results.json').read_text(encoding='utf-8')):
             self.assertIn(f'id="{product["slug"]}"', html)
-        self.assertEqual(len(assets.videos), 21)
+        self.assertEqual(len(assets.videos), 23)
         for link in assets.links:
             if not link.startswith(('http:', 'https:', '#', 'mailto:')):
                 self.assertTrue((ROOT / link.split('#')[0]).exists(), link)
@@ -50,6 +53,13 @@ class EnglishPublicationTests(unittest.TestCase):
         for recording in examples['recordings']:
             self.assertIn('media/' + recording['file'], assets.videos)
 
+        gemini = json.loads((ROOT / 'data/parley-gemini-20261207.json').read_text(encoding='utf-8'))
+        self.assertFalse(gemini['primary_normal_translation'])
+        for recording in gemini['recordings']:
+            video = 'media/' + recording['file']
+            self.assertIn(video, assets.videos)
+            self.assertIn(recording['poster'], assets.links)
+            self.assertEqual(hashlib.sha256((ROOT / video).read_bytes()).hexdigest(), recording['public_sha256'])
 
 if __name__ == '__main__':
     unittest.main()

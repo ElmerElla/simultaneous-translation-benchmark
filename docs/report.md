@@ -169,6 +169,12 @@ Qwen Live 11 The first round of Shanghai line's first subtitle/first audible tra
 Qwen Live impaired network recording first subtitle/first response is about 100 ms configuration 5.0/5.2 seconds, 4.8/4.5 seconds after replay, 10% packet loss configuration 4.6/4.7 seconds. The replay difference is calculated from the starting point of the replay original sound.
 The two rounds of data for the Singapore line on 11 and 11 can be viewed in the retest comparison.[retest control](parley-normal-retest-20261112.md)
 
+### Gemini 4 supplementary retest
+
+In the December 7 Windows review, first caption / first translated speech took 5.45 / 5.81 seconds on the first Kore pass, 4.20 / 5.31 seconds on the Kore repeat, and 4.84 / 5.96 seconds with the clone. Both Kore caption passes left the currency implicit. The clone retained all five S01 facts in captions and assisted speech transcription. Its raw CAMPPlus cosine similarity was 0.3035 for full S01, compared with 0.0555 and 0.0515 for Kore.
+
+[Gemini retest, method and limitations](parley-gemini-20261207.md) · [Structured results](../data/parley-gemini-20261207.json) · [Kore recording](../media/parley-gemini-kore.mp4) · [Clone recording](../media/parley-gemini-clone.mp4)
+
 ### Doubao Mac short-utterance and pause examples (01, 02)
 
 These two Mac recordings use different audio from the standard S01 cross-product test. They are supplementary evidence of low latency only, are excluded from the comparison table, and do not replace the latest adopted Qwen test. The lowest observed latency is approximately 1.7 seconds; this is not representative of long utterances or continuous speech.

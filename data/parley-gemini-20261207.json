@@ -1,0 +1,287 @@
+{
+  "product": "Parley Voice",
+  "client_model_label": "Gemini 4",
+  "route": "Singapore dedicated route",
+  "review_date": "2026-12-07",
+  "platform": "Windows",
+  "direction": "Chinese to English",
+  "primary_normal_translation": false,
+  "timing_method": {
+    "video_fps": 30,
+    "decoded_wav_zero_original_pts_s": -0.021,
+    "rms_window_ms": 10,
+    "rms_threshold_dbfs": -50,
+    "source_track": "Digitally silent in both originals. S01 onset was located by reference waveform matching in the mix.",
+    "reference_speech_onset_s": 0.17,
+    "reference_alignment_offsets_s": [
+      16.3507,
+      63.6957,
+      11.1554
+    ],
+    "source_normalized_correlations": [
+      0.993,
+      0.993,
+      0.999
+    ],
+    "capture_paths_calibrated": false
+  },
+  "startup": {
+    "kore_window_pts_interval_s": [
+      4.967,
+      5.067
+    ],
+    "kore_setup_pts_interval_s": [
+      5.833,
+      5.9
+    ],
+    "kore_audio_preparation_pts_s": 7.967,
+    "kore_listening_pts_s": 14.933,
+    "clone_listening_pts_s": 8.0
+  },
+  "recordings": [
+    {
+      "id": "kore",
+      "label": "Kore system voice",
+      "original_duration_s": 105.233,
+      "original_sha256": "645e68ae8d8376bed3a6ea1f7e5d4d119e990ba721b4af40ca45e552e82eedfe",
+      "file": "parley-gemini-kore.mp4",
+      "public_duration_s": 87.8,
+      "original_video_pts_at_public_zero_s": 15.0,
+      "size_bytes": 3174316,
+      "public_sha256": "6fabc90e71c37fd9559c6a737e7c83c6492dceeba84f9d28ce1bc59eeb70d46e",
+      "poster": "evidence/images/parley-gemini-kore-captions.jpg",
+      "isolated_speech_peak": 0.778656005859375,
+      "isolated_speech_full_scale_samples": 0,
+      "speech_activity_intervals_at_minus_50_dbfs": [
+        [
+          22.329,
+          35.269
+        ],
+        [
+          35.549,
+          36.809
+        ],
+        [
+          36.989,
+          46.039
+        ],
+        [
+          46.269,
+          52.789
+        ],
+        [
+          69.179,
+          82.129
+        ],
+        [
+          82.419,
+          83.669
+        ],
+        [
+          83.849,
+          92.889
+        ],
+        [
+          93.119,
+          100.239
+        ]
+      ]
+    },
+    {
+      "id": "clone",
+      "label": "Real-time input voice clone",
+      "original_duration_s": 53.833,
+      "original_sha256": "85f1c82611b9dafeceab9214da540fc62c54de9eba0ddb2efb89853fb88190cc",
+      "file": "parley-gemini-clone.mp4",
+      "public_duration_s": 39.0,
+      "original_video_pts_at_public_zero_s": 10.5,
+      "size_bytes": 1320151,
+      "public_sha256": "4a919343438d4beaf3e92d87368a88f63817970b3fb2e8bbacb6cc8122238250",
+      "poster": "evidence/images/parley-gemini-clone-captions.jpg",
+      "isolated_speech_peak": 0.57568359375,
+      "isolated_speech_full_scale_samples": 0,
+      "speech_activity_intervals_at_minus_50_dbfs": [
+        [
+          17.289,
+          21.419
+        ],
+        [
+          21.749,
+          25.909
+        ],
+        [
+          26.349,
+          31.309
+        ],
+        [
+          31.939,
+          33.249
+        ],
+        [
+          33.539,
+          35.419
+        ],
+        [
+          35.929,
+          41.949
+        ],
+        [
+          42.449,
+          48.079
+        ]
+      ]
+    }
+  ],
+  "runs": [
+    {
+      "id": "kore-first",
+      "recording_id": "kore",
+      "source_pts_s": 16.521,
+      "last_frame_without_english_caption": 658,
+      "first_caption_frame": 659,
+      "first_caption_pts_s": 21.967,
+      "first_speech_pts_s": 22.329,
+      "s01_final_fact_frame": 994,
+      "s01_final_fact_pts_s": 33.133,
+      "s01_speech_end_pts_s": 35.269,
+      "all_speech_end_pts_s": 52.789,
+      "first_caption_delay_s": 5.446,
+      "first_speech_delay_s": 5.808,
+      "s01_speech_elapsed_s": 18.748,
+      "caption_facts": [
+        "correct",
+        "partial",
+        "partial",
+        "correct",
+        "correct"
+      ],
+      "assisted_speech_facts": [
+        "correct",
+        "currency unconfirmed",
+        "currency unconfirmed",
+        "correct",
+        "correct"
+      ]
+    },
+    {
+      "id": "kore-repeat",
+      "recording_id": "kore",
+      "source_pts_s": 63.866,
+      "last_frame_without_english_caption": 2041,
+      "first_caption_frame": 2042,
+      "first_caption_pts_s": 68.067,
+      "first_speech_pts_s": 69.179,
+      "s01_final_fact_frame": 2404,
+      "s01_final_fact_pts_s": 80.133,
+      "s01_speech_end_pts_s": 82.129,
+      "all_speech_end_pts_s": 100.239,
+      "first_caption_delay_s": 4.201,
+      "first_speech_delay_s": 5.313,
+      "s01_speech_elapsed_s": 18.263,
+      "caption_facts": [
+        "correct",
+        "partial",
+        "partial",
+        "correct",
+        "correct"
+      ],
+      "assisted_speech_facts": [
+        "correct",
+        "currency unconfirmed",
+        "currency unconfirmed",
+        "correct",
+        "correct"
+      ]
+    },
+    {
+      "id": "clone",
+      "recording_id": "clone",
+      "source_pts_s": 11.325,
+      "last_frame_without_english_caption": 484,
+      "first_caption_frame": 485,
+      "first_caption_pts_s": 16.167,
+      "first_speech_pts_s": 17.289,
+      "s01_final_fact_frame": 869,
+      "s01_final_fact_pts_s": 28.967,
+      "s01_speech_end_pts_s": 31.309,
+      "all_speech_end_pts_s": 48.079,
+      "first_caption_delay_s": 4.842,
+      "first_speech_delay_s": 5.964,
+      "s01_speech_elapsed_s": 19.984,
+      "caption_facts": [
+        "correct",
+        "correct",
+        "correct",
+        "correct",
+        "correct"
+      ],
+      "assisted_speech_facts": [
+        "correct",
+        "correct",
+        "correct",
+        "correct",
+        "correct"
+      ]
+    }
+  ],
+  "speaker_comparison": {
+    "model": "CAMPPlus 192 dimensions",
+    "model_sha256": "f682b514c05d947ee3fa91cd6ec6c5c7543479a128373fa29b1faedccd21fd11",
+    "metric": "Raw cosine similarity to the same Chinese S01 source",
+    "english_segments": {
+      "N1_S01": {
+        "start": 22.3,
+        "end": 35.3,
+        "duration": 12.92,
+        "rms_db": -20.18385124206543,
+        "peak": 0.6947021484375,
+        "cosine": 0.05545775592327118
+      },
+      "N1_F4_F5": {
+        "start": 29.56,
+        "end": 35.3,
+        "duration": 5.74,
+        "rms_db": -20.893556594848633,
+        "peak": 0.686767578125,
+        "cosine": 0.050635892897844315
+      },
+      "N2_S01": {
+        "start": 69.15,
+        "end": 82.16,
+        "duration": 13.01,
+        "rms_db": -19.952068328857422,
+        "peak": 0.7685546875,
+        "cosine": 0.05151160806417465
+      },
+      "N2_F4_F5": {
+        "start": 76.47,
+        "end": 82.16,
+        "duration": 5.62,
+        "rms_db": -19.857057571411133,
+        "peak": 0.7685546875,
+        "cosine": 0.0625462457537651
+      },
+      "C1_S01": {
+        "start": 17.26,
+        "end": 31.34,
+        "duration": 14.08,
+        "rms_db": -26.269344329833984,
+        "peak": 0.42218017578125,
+        "cosine": 0.3034971356391907
+      },
+      "C1_F4_F5": {
+        "start": 26.16,
+        "end": 31.34,
+        "duration": 5.02,
+        "rms_db": -24.59503936767578,
+        "peak": 0.414886474609375,
+        "cosine": 0.2735981345176697
+      }
+    }
+  },
+  "speech_notes": {
+    "kore_currency": "Whole-track and amount-only assisted transcriptions show dollar symbols. Spoken currency unconfirmed.",
+    "clone_followup_tail": "Possible spoken omission after S01. The final clause is present in captions.",
+    "human_listening_assessment": false
+  }
+}

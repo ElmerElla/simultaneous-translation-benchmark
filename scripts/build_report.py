@@ -25,7 +25,7 @@ def inline(text):
     return re.sub(r'\[([^\]]+)\]\(([^)]+)\)',link,text)
 
 
-def render(markdown,products,media):
+def render(markdown,products,media,gemini_recordings=()):
     lines=markdown.splitlines();parts=[];nav=[];i=0
     products = [{**p, 'cases': [c for c in p['cases'] if c.get('adopted') is not False]} for p in products]
     used_media = {c['video_id'] for p in products for c in p['cases']}
@@ -48,6 +48,19 @@ def render(markdown,products,media):
                 for m in product_media:
                     case=next(c for c in p['cases'] if c['video_id']==m['id'])
                     parts.append(f'<figure class="video-card"><figcaption><strong>{m["id"]}</strong> <span>{m["public_duration_s"]:.1f} s · redacted viewing copy</span></figcaption><video id="video-{m["id"]}" controls playsinline preload="none" poster="{case["evidence_image"]}" src="media/{m["file"]}"></video><a href="media/{m["file"]}">Download video</a></figure>')
+                parts.append('</div>')
+            if text == 'Gemini 4 supplementary retest':
+                parts.append('<div class="video-list">')
+                for recording in gemini_recordings:
+                    label = html.escape(recording['label'])
+                    filename = html.escape(recording['file'])
+                    poster = html.escape(recording['poster'])
+                    parts.append(
+                        f'<figure class="video-card"><figcaption><strong>{label}</strong></figcaption>'
+                        f'<video id="video-{filename[:-4]}" controls playsinline preload="none" '
+                        f'poster="{poster}" src="media/{filename}"></video>'
+                        f'<a href="media/{filename}">Download video</a></figure>'
+                    )
                 parts.append('</div>')
             if text.startswith('Doubao Mac short-utterance and pause examples'):
                 for normal in by_name['Parley Voice'].get('normal_translation', {}).get('recordings', []):
@@ -87,7 +100,8 @@ def main():
     markdown=(ROOT/'docs/report.md').read_text(encoding='utf-8')
     products=json.loads((ROOT/'data/results.json').read_text(encoding='utf-8'))
     media=json.loads((ROOT/'data/media-manifest.json').read_text(encoding='utf-8'))
-    (ROOT/'report.html').write_text(render(markdown,products,media),encoding='utf-8')
+    gemini = json.loads((ROOT/'data/parley-gemini-20261207.json').read_text(encoding='utf-8'))
+    (ROOT/'report.html').write_text(render(markdown,products,media,gemini['recordings']),encoding='utf-8')
     print('Built report.html from final Markdown')
 
 

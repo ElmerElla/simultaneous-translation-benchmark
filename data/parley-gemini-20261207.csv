@@ -1,0 +1,4 @@
+id,recording_id,source_pts_s,last_frame_without_english_caption,first_caption_frame,first_caption_pts_s,first_speech_pts_s,s01_final_fact_frame,s01_final_fact_pts_s,s01_speech_end_pts_s,all_speech_end_pts_s,first_caption_delay_s,first_speech_delay_s,s01_speech_elapsed_s
+kore-first,kore,16.521,658,659,21.967,22.329,994,33.133,35.269,52.789,5.446,5.808,18.748
+kore-repeat,kore,63.866,2041,2042,68.067,69.179,2404,80.133,82.129,100.239,4.201,5.313,18.263
+clone,clone,11.325,484,485,16.167,17.289,869,28.967,31.309,48.079,4.842,5.964,19.984
